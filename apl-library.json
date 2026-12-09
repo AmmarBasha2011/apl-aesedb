@@ -1,20 +1,20 @@
 {
-  "name": "aesedb",
-  "package": "aesedb",
-  "version": "1.0.0",
-  "title": "مكتبة aesedb للغة APL",
-  "description": "مكتبة aesedb للغة APL. كلمات عربية للغة APL تلف حزمة aesedb.",
-  "entry": "aesedb_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aesedb"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aesedb"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aesedb"
+ "name": "aesedb",
+ "package": "aesedb",
+ "version": "1.0.0",
+ "title": "مكتبة aesedb للغة APL",
+ "description": "تحليل ملفات NTDS بأسماء عربية: قراءة صفحات ESENT، ووسومها، وخصائصها.",
+ "entry": "aesedb_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aesedb"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aesedb"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aesedb"
 }
